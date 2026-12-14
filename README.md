@@ -2,8 +2,9 @@
 title: "About"
 permalink: "/about/"
 layout: page
+description: A blog about life written by Srinidhi Srini.
+hero: "/assets/about.svg"
 ---
-A blog about life written by Srinidhi Srini.
 
 ## Credits
 
